@@ -18,8 +18,9 @@
 }
 
 @media (max-width:768px) {
-  .banner-container { text-align: center;
-}
+  .banner-container {
+    text-align: center;
+  }
 }
 .main-container {
   display: block;
