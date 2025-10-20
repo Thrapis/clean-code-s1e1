@@ -1,18 +1,22 @@
 /* Basic Style */
+
 .page-container {
   background-color: #f8f8f8;
   color: #333;
   font-family: Lato, sans-serif;
 }
+
 .banner-container {
   width: 500px;
   margin: 0 auto;
   display: block;
   text-align: right;
 }
+
 .banner-container .banner {
   width: 100%;
 }
+
 .banner-container .more-info-link {
   font-family: fantasy, cursive;
 }
@@ -22,32 +26,39 @@
     text-align: center;
   }
 }
+
 .main-container {
   display: block;
   width: 500px;
   margin: 0 auto 0;
 }
+
 .task-input,
 .task-label {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
+
 .new-task-container {
   display: flex;
 }
+
 ul {
   margin: 0;
   padding: 0px;
 }
+
 li,
 h3 {
   list-style: none;
 }
+
 input,
-button{
+button {
   outline: none;
 }
+
 button {
   background: none;
   border: 0px;
@@ -57,10 +68,13 @@ button {
   font-family: Lato, sans-serif;
   cursor: pointer;
 }
+
 button:hover {
   color: #3a3a3a;
 }
+
 /* Heading */
+
 .section-title {
   color: #333;
   font-weight: 700;
@@ -70,6 +84,7 @@ button:hover {
   margin: 0;
   text-transform: uppercase;
 }
+
 .task-input {
   margin: 0;
   font-size: 18px;
@@ -82,20 +97,24 @@ button:hover {
   font-family: Lato, sans-serif;
   color: #888;
 }
+
 .task-input:focus {
   color: #333;
 }
 
 /* New Task */
+
 #add-task-form .section-title {
   display: block;
   margin: 0 0 20px;
 }
+
 #new-task-input {
   width: 318px;
 }
 
 /* Task list */
+
 .task-item {
   overflow: hidden;
   padding: 20px 0;
@@ -104,6 +123,7 @@ button:hover {
   justify-content: space-between;
   align-items: center;
 }
+
 .task-item > * {
   vertical-align: middle;
 }
@@ -111,31 +131,37 @@ button:hover {
 .task-item > .task-check {
   margin: 0 10px;
 }
+
 .task-item > .task-label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
-.task-item >    .task-input {
+
+.task-item > .task-input {
   width: 226px;
 }
+
 button.delete-button .icon {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
+
 button.delete-button .icon:hover {
   transform: rotateZ(0);
 }
 
 /* Completed */
+
 #completed-tasks .task-label {
   text-decoration: line-through;
   color: #888;
 }
 
 /* Edit Task */
+
 .task-item .task-input {
   display: none;
 }
