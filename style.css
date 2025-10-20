@@ -13,11 +13,11 @@
   text-align: right;
 }
 
-.banner-container .banner {
+.banner-container__banner {
   width: 100%;
 }
 
-.banner-container .more-info-link {
+.banner-container__more-info-link {
   font-family: fantasy, cursive;
 }
 
@@ -33,14 +33,15 @@
   margin: 0 auto 0;
 }
 
-.task-input,
-.task-label {
+.new-task-section__form__input,
+.task__input,
+.task__label {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
 
-.new-task-container {
+.new-task-section__form {
   display: flex;
 }
 
@@ -75,7 +76,9 @@ button:hover {
 
 /* Heading */
 
-.section-title {
+.new-task-section__title,
+.to-do-section__title,
+.completed-section__title {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -85,7 +88,8 @@ button:hover {
   text-transform: uppercase;
 }
 
-.task-input {
+.new-task-section__form__input,
+.task__input {
   margin: 0;
   font-size: 18px;
   line-height: 18px;
@@ -98,13 +102,14 @@ button:hover {
   color: #888;
 }
 
-.task-input:focus {
+.new-task-section__form__input:focus,
+.task__input:focus {
   color: #333;
 }
 
 /* New Task */
 
-#add-task-form .section-title {
+.new-task-section__title {
   display: block;
   margin: 0 0 20px;
 }
@@ -115,7 +120,7 @@ button:hover {
 
 /* Task list */
 
-.task-item {
+.task {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
@@ -124,53 +129,53 @@ button:hover {
   align-items: center;
 }
 
-.task-item > * {
+.task > * {
   vertical-align: middle;
 }
 
-.task-item > .task-check {
+.task__check {
   margin: 0 10px;
 }
 
-.task-item > .task-label {
+.task__label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
   width: 226px;
 }
 
-.task-item > .task-input {
+.task__input {
   width: 226px;
 }
 
-button.delete-button .icon {
+.task__delete-button__icon {
   height: 2em;
   transform: rotateZ(45deg);
   transition: transform 200ms ease-in;
 }
 
-button.delete-button .icon:hover {
+.task__delete-button__icon:hover {
   transform: rotateZ(0);
 }
 
 /* Completed */
 
-#completed-tasks .task-label {
+#completed-tasks .task__label {
   text-decoration: line-through;
   color: #888;
 }
 
 /* Edit Task */
 
-.task-item .task-input {
+.task .task__input {
   display: none;
 }
 
-.task-item.edit-mode .task-input {
+.task.task_edit-mode .task__input {
   display: inline-block;
   width: 224px;
 }
 
-.task-item.edit-mode .task-label {
+.task.task_edit-mode .task__label {
   display: none;
 }
